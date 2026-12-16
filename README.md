@@ -1,2 +1,2 @@
-# SmartCare_Appointment_Scheduling
-A Python clinic appointment scheduler for booking, rescheduling and cancelling appointments, with automated tests written in pytest.
+# Assignment 02
+Assignment 02 - Software Technology 1
