@@ -1,2 +1,2 @@
-# Software Technology 1 – Assignment 2
-This repository contains my weekly Assignment 2 work
+# SmartCare_Appointment_Scheduling
+A Python clinic appointment scheduler for booking, rescheduling and cancelling appointments, with automated tests written in pytest.
